@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f8f5;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color: #2b7a0b;
+  font-size: 24px;
+}
+
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #2b7a0b;
+  font-weight: bold;
+}
+
+nav a.active {
+  border-bottom: 2px solid #2b7a0b;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  background-color: #e9f7ec;
+}
+
+.banner img {
+  width: 45%;
+  border-radius: 10px;
+}
+
+.banner-text {
+  max-width: 45%;
+}
+
+.btn, .btn-small {
+  display: inline-block;
+  background-color: #2b7a0b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.products, .benefits, .testimonial, .blog {
+  text-align: center;
+  padding: 40px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product img {
+  width: 150px;
+  border-radius: 10px;
+}
+
+.benefit-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.benefit img {
+  width: 60px;
+}
+
+blockquote {
+  font-style: italic;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 60%;
+  margin: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #2b7a0b;
+  color: white;
+}
